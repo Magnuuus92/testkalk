@@ -7,7 +7,7 @@
             Console.WriteLine("Enter first number:");
             double input1 = Convert.ToDouble(Console.ReadLine());
 
-            Console.WriteLine("Do you want to subtract:1, add:2, multiply:3 or divide:4 percentage: 5");
+            Console.WriteLine("Do you want to subtract:1, add:2, multiply:3, divide:4, percentage:5, Test:6");
             double inputM = Convert.ToDouble(Console.ReadLine());
 
 
@@ -19,27 +19,38 @@
             {
 
                 double result = input1 - input2;
-                Console.WriteLine(result);
+                Console.WriteLine("this is your result:" + result);
             }
             if (inputM == 2)
             {
 
                 double result = input1 + input2;
-                Console.WriteLine(result);
+                Console.WriteLine("this is your result:" + result);
             }
             if (inputM == 3)
             {
 
                 double result = input1 * input2;
-                Console.WriteLine(result);
+                Console.WriteLine("this is your result:" + result);
             }
 
             if (inputM == 5)
             {
                 double hundred = 100;
                 double result = input1 / input2 * hundred;
-                Console.WriteLine(result);
+                Console.WriteLine("this is your result:" + result);
             }
+
+
+            if (inputM == 6)
+            {
+
+                double result = input1 + input2 + 1;
+                string stringResults = result.ToString();
+                Console.WriteLine("this is your result:" + stringResults);
+            }
+
+
 
             if (inputM == 4)
 
@@ -53,7 +64,9 @@
                 {
 
                     double result = input1 / input2;
-                    Console.WriteLine(result);
+
+                    Console.WriteLine("this is your result:" + result);
+
                 }
 
 

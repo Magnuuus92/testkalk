@@ -12,3 +12,4 @@ C:\Users\MMSor\Desktop\kodemappe-prosjekter\testkalk\MyConsoleApp\obj\Debug\net9
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\testkalk\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.pdb
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\testkalk\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.genruntimeconfig.cache
 C:\Users\MMSor\Desktop\kodemappe-prosjekter\testkalk\MyConsoleApp\obj\Debug\net9.0\ref\MyConsoleApp.dll
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\testkalk\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.sourcelink.json
